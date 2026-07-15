@@ -1,0 +1,6 @@
+{
+  "name": "Game GDD & Vertical Slice Consolidator",
+  "description": "Consolidate scattered videogame design documents and technical specs into a centralized, single-source-of-truth markdown GDD with an interactive Vertical Slice planner and roadmap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
